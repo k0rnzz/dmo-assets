@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>สื่อการสอนการยิงปืนเบื้องต้น | ทหารกองประจำการ</title>
+  <meta name="description" content="สื่อการสอนพื้นฐานการใช้และการยิงอาวุธปืนสำหรับทหารกองประจำการที่ยังไม่เคยยิงปืนมาก่อน เน้นความปลอดภัยเป็นอันดับแรก" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<!-- ===== แถบบนสุด ===== -->
+<header class="topbar">
+  <button id="navToggle" class="nav-toggle" aria-label="เปิด/ปิดเมนู" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="brand">
+    <span class="brand-badge" aria-hidden="true">◈</span>
+    <div class="brand-text">
+      <strong>การยิงปืนเบื้องต้น</strong>
+      <small>หลักสูตรทหารกองประจำการ · ผู้ไม่เคยยิงปืนมาก่อน</small>
+    </div>
+  </div>
+  <button id="themeToggle" class="theme-toggle" aria-label="สลับโหมดสว่าง/มืด">โหมดมืด</button>
+</header>
+
+<div class="layout">
+
+  <!-- ===== สารบัญ / เมนูข้าง ===== -->
+  <nav id="sidebar" class="sidebar" aria-label="สารบัญบทเรียน">
+    <p class="side-title">สารบัญบทเรียน</p>
+    <ol class="toc">
+      <li><a href="#intro">บทนำ &amp; วัตถุประสงค์</a></li>
+      <li><a href="#safety">กฎความปลอดภัย 4 ข้อ</a></li>
+      <li><a href="#gear">อุปกรณ์ป้องกันภัย</a></li>
+      <li><a href="#parts">ส่วนประกอบของปืนเล็กยาว</a></li>
+      <li><a href="#positions">ท่ายิงพื้นฐาน</a></li>
+      <li><a href="#aim">การเล็ง (การจัดศูนย์)</a></li>
+      <li><a href="#breath">การควบคุมการหายใจ</a></li>
+      <li><a href="#trigger">การลั่นไก</a></li>
+      <li><a href="#sequence">ลำดับขั้นการยิง (B‑R‑A‑S‑S)</a></li>
+      <li><a href="#load">บรรจุ · เลิกบรรจุ · ทำให้ปลอดภัย</a></li>
+      <li><a href="#commands">คำสั่งในสนามยิงปืน</a></li>
+      <li><a href="#malfunction">แก้เหตุติดขัด (SPORTS)</a></li>
+      <li><a href="#care">การดูแลรักษาอาวุธ</a></li>
+      <li><a href="#rules">ระเบียบสนามยิงปืน</a></li>
+      <li><a href="#quiz">แบบทดสอบตนเอง</a></li>
+    </ol>
+    <p class="side-note">แตะหัวข้อเพื่อไปยังบทเรียน · เหมาะสำหรับฉายในห้องเรียนและเปิดในมือถือ</p>
+  </nav>
+  <div id="scrim" class="scrim" hidden></div>
+
+  <!-- ===== เนื้อหา ===== -->
+  <main class="content">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">สื่อการสอน · ระดับพื้นฐาน</p>
+      <h1>การใช้และการยิงอาวุธปืนเบื้องต้น</h1>
+      <p class="lead">
+        บทเรียนสำหรับ<strong>ทหารกองประจำการที่ยังไม่เคยยิงปืนมาก่อน</strong>
+        เริ่มจาก “ความปลอดภัย” ก่อนจับปืนจริง แล้วค่อย ๆ เรียนรู้ท่ายิง การเล็ง
+        การหายใจ และการลั่นไก อย่างเป็นขั้นตอน
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#safety">เริ่มที่กฎความปลอดภัย</a>
+        <a class="btn btn-ghost" href="#quiz">ทำแบบทดสอบ</a>
+      </div>
+      <div class="hero-safety">
+        <span class="hero-safety-ico" aria-hidden="true">⚠</span>
+        <p>ห้ามจับหรือลองกลไกอาวุธจริงโดยไม่มีครูฝึกควบคุม การฝึกทุกครั้งต้องอยู่ในสายตาของครูฝึกและปฏิบัติตามคำสั่งเท่านั้น</p>
+      </div>
+    </section>
+
+    <!-- ==================== บทนำ ==================== -->
+    <section id="intro" class="sect">
+      <div class="sect-head"><span class="num">01</span><h2>บทนำ และ วัตถุประสงค์การเรียนรู้</h2></div>
+      <p>
+        อาวุธปืนเป็นเครื่องมือของทหารที่มีอานุภาพสูงและอันตรายถึงชีวิต หากใช้ด้วยความรู้และวินัย
+        มันคือเครื่องมือที่ปลอดภัยและเชื่อถือได้ แต่หากประมาทเพียงเสี้ยววินาที ก็อาจเกิดอันตราย
+        ต่อตนเองและผู้อื่นได้ บทเรียนนี้ปูพื้นฐานตั้งแต่ “ศูนย์” สำหรับผู้ที่ไม่เคยจับปืนมาก่อน
+      </p>
+      <p class="objective-head">เมื่อจบบทเรียนนี้ ผู้เรียนจะสามารถ:</p>
+      <ul class="checklist">
+        <li>ท่องและปฏิบัติตาม <strong>กฎความปลอดภัยในการใช้อาวุธปืน 4 ข้อ</strong> ได้อย่างขึ้นใจ</li>
+        <li>เรียกชื่อ <strong>ส่วนประกอบหลัก</strong> ของปืนเล็กยาวได้</li>
+        <li>เข้า <strong>ท่ายิงพื้นฐาน</strong> (นอน · คุกเข่า · ยืน) ได้อย่างถูกต้องและมั่นคง</li>
+        <li>อธิบาย <strong>หลักการเล็ง การหายใจ และการลั่นไก</strong> ได้</li>
+        <li>ปฏิบัติตาม <strong>คำสั่งในสนามยิงปืน</strong> และแก้ไขเหตุติดขัดเบื้องต้นได้</li>
+      </ul>
+      <div class="callout callout-tip">
+        <strong>แนวคิดสำคัญ:</strong> การยิงปืนแม่นเกิดจาก “พื้นฐานที่ถูกต้อง ทำซ้ำจนเป็นนิสัย” ไม่ใช่พรสวรรค์
+        ค่อย ๆ ฝึกทีละขั้น อย่ารีบร้อน
+      </div>
+    </section>
+
+    <!-- ==================== ความปลอดภัย ==================== -->
+    <section id="safety" class="sect sect-safety">
+      <div class="sect-head"><span class="num">02</span><h2>กฎความปลอดภัยในการใช้อาวุธปืน 4 ข้อ</h2></div>
+      <p class="sect-intro">
+        นี่คือหัวใจของบทเรียนทั้งหมด <strong>ต้องท่องให้ได้และปฏิบัติทุกครั้งที่แตะปืน</strong>
+        แม้จะรู้ว่าปืนไม่มีกระสุนก็ตาม กฎทั้ง 4 ข้อทำงานร่วมกัน—หากเผลอผิดข้อหนึ่ง อีกสามข้อจะยังป้องกันไม่ให้เกิดเหตุร้าย
+      </p>
+
+      <div class="rules-grid">
+        <article class="rule-card">
+          <div class="rule-top"><span class="rule-no">1</span>
+            <svg viewBox="0 0 48 48" class="rule-ico" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 24l6 6 12-14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>ถือเสมือนมีกระสุนบรรจุอยู่เสมอ</h3>
+          <p>ปฏิบัติต่อปืนทุกกระบอกราวกับว่ามันบรรจุกระสุนและพร้อมยิงอยู่ตลอดเวลา ไม่มีคำว่า “ปืนไม่มีลูก” อย่าไว้ใจว่างไว้ในมือ ต้องตรวจด้วยตนเองเสมอ</p>
+        </article>
+
+        <article class="rule-card">
+          <div class="rule-top"><span class="rule-no">2</span>
+            <svg viewBox="0 0 48 48" class="rule-ico" aria-hidden="true"><path d="M6 30h24v-6l12 6-12 6v-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><line x1="8" y1="10" x2="40" y2="42" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <h3>อย่าเล็งปากกระบอกไปยังสิ่งที่ไม่ต้องการทำลาย</h3>
+          <p>ควบคุมทิศทางปากกระบอกปืน (Muzzle) ตลอดเวลา ให้ชี้ไปในทิศปลอดภัย—พื้น ท้องฟ้า หรือแนวเป้า—ไม่ชี้ไปที่คน แม้ขณะเดิน หัน หรือส่งต่อปืน</p>
+        </article>
+
+        <article class="rule-card">
+          <div class="rule-top"><span class="rule-no">3</span>
+            <svg viewBox="0 0 48 48" class="rule-ico" aria-hidden="true"><rect x="14" y="20" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M24 20V12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="27" r="3.2" fill="currentColor"/></svg>
+          </div>
+          <h3>นิ้วอยู่นอกโกร่งไก จนกว่าจะเล็งและพร้อมยิง</h3>
+          <p>วางนิ้วชี้แนบข้างโครงปืนเหนือโกร่งไก ห้ามเอานิ้วเข้าในโกร่งไกจนกว่าจะเล็งไปที่เป้าและตัดสินใจยิงแล้วเท่านั้น นี่คือกฎที่ป้องกันการลั่นโดยไม่ตั้งใจได้มากที่สุด</p>
+        </article>
+
+        <article class="rule-card">
+          <div class="rule-top"><span class="rule-no">4</span>
+            <svg viewBox="0 0 48 48" class="rule-ico" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="24" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="2.6"/><line x1="24" y1="2" x2="24" y2="10" stroke="currentColor" stroke-width="2.6"/><line x1="24" y1="38" x2="24" y2="46" stroke="currentColor" stroke-width="2.6"/><line x1="2" y1="24" x2="10" y2="24" stroke="currentColor" stroke-width="2.6"/><line x1="38" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="2.6"/></svg>
+          </div>
+          <h3>รู้จักเป้าหมาย และสิ่งที่อยู่หน้า–หลังเป้า</h3>
+          <p>ก่อนยิง ต้องแน่ใจว่าเป้าคืออะไร มีอะไรอยู่หน้าเป้าและเลยเป้าออกไป กระสุนสามารถทะลุหรือเฉียดไปโดนสิ่งที่อยู่เบื้องหลังได้ ต้องมีแนวกันกระสุน (Backstop) เสมอ</p>
+        </article>
+      </div>
+
+      <div class="callout callout-danger">
+        <strong>จำให้ขึ้นใจ:</strong> อุบัติเหตุจากปืนเกือบทั้งหมด เกิดจากการละเมิดกฎเหล่านี้พร้อมกันหลายข้อ
+        “เผลอเอานิ้วเข้าโกร่งไก + เล็งปากกระบอกไปที่คน” = อันตรายถึงชีวิต จงมีวินัยเสมอ
+      </div>
+    </section>
+
+    <!-- ==================== อุปกรณ์ป้องกัน ==================== -->
+    <section id="gear" class="sect">
+      <div class="sect-head"><span class="num">03</span><h2>อุปกรณ์ป้องกันภัยส่วนบุคคล</h2></div>
+      <p>ก่อนเข้าสนามยิงปืน ต้องสวมอุปกรณ์ป้องกันให้ครบทุกครั้ง เสียงปืนดังเกิน 140 เดซิเบล ทำลายการได้ยินถาวรได้ในนัดเดียว</p>
+      <div class="gear-grid">
+        <div class="gear-item"><span class="gear-ico" aria-hidden="true">🎧</span><h4>ป้องกันหู</h4><p>ที่อุดหู (Earplug) หรือครอบหู (Earmuff) หรือใช้ทั้งสองอย่างพร้อมกันในสนามที่เสียงดังมาก</p></div>
+        <div class="gear-item"><span class="gear-ico" aria-hidden="true">🥽</span><h4>ป้องกันตา</h4><p>แว่นตานิรภัย กันปลอกกระสุน เศษดินปืน หรือสะเก็ดที่กระเด็นเข้าตา</p></div>
+        <div class="gear-item"><span class="gear-ico" aria-hidden="true">🪖</span><h4>ตามระเบียบหน่วย</h4><p>สวมหมวก เครื่องแต่งกาย และปลอกแขน/เกราะ ตามที่ครูฝึกและระเบียบสนามกำหนด</p></div>
+        <div class="gear-item"><span class="gear-ico" aria-hidden="true">🧤</span><h4>ความพร้อมร่างกาย</h4><p>แจ้งครูฝึกหากเจ็บป่วย มึนงง หรือรับประทานยาที่ทำให้ง่วง ห้ามฝึกยิงหากร่างกายไม่พร้อม</p></div>
+      </div>
+    </section>
+
+    <!-- ==================== ส่วนประกอบ ==================== -->
+    <section id="parts" class="sect">
+      <div class="sect-head"><span class="num">04</span><h2>ส่วนประกอบหลักของปืนเล็กยาว</h2></div>
+      <p>รู้จักชื่อชิ้นส่วนหลัก ช่วยให้เข้าใจคำสั่งของครูฝึกและดูแลรักษาอาวุธได้ถูกต้อง (ภาพประกอบเป็นแผนผังอย่างง่าย)</p>
+
+      <div class="diagram-wrap">
+        <svg viewBox="0 0 640 220" class="rifle-svg" role="img" aria-label="แผนผังส่วนประกอบปืนเล็กยาว">
+          <!-- barrel -->
+          <rect x="70" y="96" width="470" height="16" rx="3" class="d-metal"/>
+          <!-- muzzle -->
+          <rect x="540" y="98" width="60" height="12" rx="3" class="d-metal"/>
+          <rect x="596" y="94" width="10" height="20" rx="2" class="d-metal"/>
+          <!-- front sight -->
+          <path d="M470 96 l6 -22 l6 22 z" class="d-accent"/>
+          <!-- rear sight -->
+          <rect x="150" y="80" width="20" height="16" rx="2" class="d-accent"/>
+          <!-- receiver -->
+          <rect x="120" y="96" width="120" height="34" rx="4" class="d-body"/>
+          <!-- magazine -->
+          <path d="M175 130 l40 0 l-6 60 l-28 0 z" class="d-body"/>
+          <!-- trigger guard + trigger -->
+          <path d="M150 130 q0 26 26 26 l6 0" fill="none" class="d-line"/>
+          <line x1="164" y1="132" x2="164" y2="150" class="d-line2"/>
+          <!-- grip -->
+          <path d="M120 130 l24 0 l-6 52 l-26 0 z" class="d-body"/>
+          <!-- stock -->
+          <path d="M120 96 l-56 6 l0 34 l56 0 z" class="d-body"/>
+          <rect x="40" y="100" width="26" height="30" rx="4" class="d-body"/>
+          <!-- charging handle -->
+          <rect x="112" y="88" width="16" height="8" rx="2" class="d-accent"/>
+
+          <!-- labels -->
+          <g class="d-label">
+            <line x1="596" y1="90" x2="596" y2="52" class="d-lead"/><text x="596" y="44" text-anchor="middle">ปากกระบอกปืน</text>
+            <line x1="476" y1="72" x2="476" y2="40" class="d-lead"/><text x="476" y="32" text-anchor="middle">ศูนย์หน้า</text>
+            <line x1="160" y1="78" x2="160" y2="46" class="d-lead"/><text x="150" y="38" text-anchor="middle">ศูนย์หลัง</text>
+            <line x1="120" y1="86" x2="96" y2="54" class="d-lead"/><text x="86" y="46" text-anchor="middle">คันรั้งลูกเลื่อน</text>
+            <line x1="180" y1="160" x2="180" y2="196" class="d-lead"/><text x="180" y="210" text-anchor="middle">ซองกระสุน</text>
+            <line x1="176" y1="150" x2="240" y2="150" class="d-lead"/><text x="248" y="154" text-anchor="start">ไก / โกร่งไก</text>
+            <line x1="130" y1="176" x2="130" y2="200" class="d-lead"/><text x="120" y="212" text-anchor="middle">ด้ามปืน</text>
+            <line x1="70" y1="120" x2="40" y2="150" class="d-lead"/><text x="34" y="162" text-anchor="start">พานท้าย</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="table-scroll">
+        <table class="tbl">
+          <thead><tr><th>ชิ้นส่วน</th><th>หน้าที่</th></tr></thead>
+          <tbody>
+            <tr><td>ปากกระบอกปืน (Muzzle)</td><td>ทางออกของกระสุน — ต้องควบคุมทิศทางเสมอ</td></tr>
+            <tr><td>ลำกล้อง (Barrel)</td><td>บังคับทิศทางและให้ความเร็วแก่หัวกระสุน</td></tr>
+            <tr><td>ศูนย์หน้า / ศูนย์หลัง</td><td>เครื่องเล็ง ใช้จัดแนวไปยังเป้าหมาย</td></tr>
+            <tr><td>คันรั้งลูกเลื่อน (Charging handle)</td><td>ดึงเพื่อบรรจุกระสุนนัดแรกและแก้เหตุติดขัด</td></tr>
+            <tr><td>โครงปืน / ลูกเลื่อน (Receiver/Bolt)</td><td>กลไกป้อน–ยิง–คัดปลอกกระสุน</td></tr>
+            <tr><td>ห้ามไก (Safety selector)</td><td>ตั้ง “ห้าม (SAFE)” เพื่อป้องกันการลั่น ตั้ง “ยิง” เมื่อจะยิง</td></tr>
+            <tr><td>ไก / โกร่งไก (Trigger/Guard)</td><td>ลั่นไกเพื่อยิง — โกร่งไกป้องกันการลั่นโดยไม่ตั้งใจ</td></tr>
+            <tr><td>ซองกระสุน (Magazine)</td><td>บรรจุและป้อนกระสุนเข้าสู่รังเพลิง</td></tr>
+            <tr><td>ด้ามปืน / พานท้าย (Grip/Stock)</td><td>สำหรับจับและดันแนบบ่าให้ปืนนิ่ง</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-tip"><strong>หมายเหตุ:</strong> ชื่อและตำแหน่งชิ้นส่วนอาจต่างกันเล็กน้อยตามแบบปืนที่หน่วยใช้ (เช่น ปลย. M16 / HK33 / TAVOR) ให้ยึดตามที่ครูฝึกของหน่วยสอนเป็นหลัก</div>
+    </section>
+
+    <!-- ==================== ท่ายิง ==================== -->
+    <section id="positions" class="sect">
+      <div class="sect-head"><span class="num">05</span><h2>ท่ายิงพื้นฐาน</h2></div>
+      <p>ท่ายิงที่ดีต้อง <strong>มั่นคง เป็นธรรมชาติ และทำซ้ำได้เหมือนเดิมทุกครั้ง</strong> หลักการร่วมของทุกท่าคือ ใช้กระดูกและพื้นรองรับน้ำหนักปืน ไม่ใช้กำลังกล้ามเนื้อเกร็งค้าง และดันพานท้ายแนบบ่าให้แน่นพอดี</p>
+      <div class="pos-grid">
+        <article class="pos-card">
+          <div class="pos-ico" aria-hidden="true">
+            <svg viewBox="0 0 120 60"><line x1="6" y1="50" x2="114" y2="50" stroke="currentColor" stroke-width="2"/><path d="M14 50 q30 -6 44 -14 l40 -10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="34" r="6" fill="currentColor"/></svg>
+          </div>
+          <h3>ท่านอนยิง</h3>
+          <p>มั่นคงที่สุด เหมาะกับผู้เริ่มต้น ลำตัวทำมุมเล็กน้อยกับแนวยิง ข้อศอกยันพื้น ใช้ร่างกายและพื้นรับน้ำหนัก</p>
+        </article>
+        <article class="pos-card">
+          <div class="pos-ico" aria-hidden="true">
+            <svg viewBox="0 0 120 60"><line x1="6" y1="54" x2="114" y2="54" stroke="currentColor" stroke-width="2"/><path d="M40 54 l0 -18 l10 -14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 36 l40 -8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="20" r="6" fill="currentColor"/></svg>
+          </div>
+          <h3>ท่าคุกเข่า / นั่งยิง</h3>
+          <p>เข่าที่วางลงเป็นฐาน วางข้อศอกแขนหน้าบนเข่า (ไม่ใช่ข้อศอกบนหัวเข่าชนกระดูก) เพื่อรองรับน้ำหนักปืน</p>
+        </article>
+        <article class="pos-card">
+          <div class="pos-ico" aria-hidden="true">
+            <svg viewBox="0 0 120 60"><line x1="6" y1="56" x2="114" y2="56" stroke="currentColor" stroke-width="2"/><path d="M52 56 l0 -30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 34 l40 -6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="18" r="6" fill="currentColor"/></svg>
+          </div>
+          <h3>ท่ายืนยิง</h3>
+          <p>มั่นคงน้อยที่สุด ยืนกางเท้าประมาณช่วงไหล่ ถ่ายน้ำหนักไปข้างหน้าเล็กน้อย ใช้แขนซ้ายเป็นเสารับปืน</p>
+        </article>
+      </div>
+      <div class="callout callout-tip"><strong>“แนวเล็งธรรมชาติ” (Natural Point of Aim):</strong> หลังเข้าที่ยิงและเล็งแล้ว ลองหลับตา หายใจเข้า–ออก แล้วลืมตา หากศูนย์เลื่อนออกจากเป้า ให้ขยับทั้งลำตัว (ไม่ใช่ฝืนแขน) จนศูนย์กลับมาที่เป้าเองตามธรรมชาติ</div>
+    </section>
+
+    <!-- ==================== การเล็ง ==================== -->
+    <section id="aim" class="sect">
+      <div class="sect-head"><span class="num">06</span><h2>การเล็ง: จัดศูนย์ &amp; ภาพเล็ง</h2></div>
+      <p>การเล็งมี 2 ส่วนที่ต้องทำพร้อมกัน และมี “กฎทอง” ข้อเดียวที่ต้องจำ:</p>
+
+      <div class="aim-layout">
+        <div class="aim-figs">
+          <figure class="aim-fig">
+            <svg viewBox="0 0 160 160" aria-label="การจัดศูนย์ที่ถูกต้อง">
+              <rect x="0" y="0" width="160" height="160" rx="10" class="aim-bg"/>
+              <!-- rear aperture -->
+              <circle cx="80" cy="110" r="30" class="aim-rear"/>
+              <circle cx="80" cy="110" r="30" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+              <!-- front post -->
+              <rect x="74" y="80" width="12" height="34" rx="2" class="aim-front"/>
+              <!-- target -->
+              <circle cx="80" cy="70" r="16" class="aim-target"/>
+            </svg>
+            <figcaption>✔ ถูกต้อง: ศูนย์หน้าอยู่กึ่งกลางศูนย์หลัง ปลายเสมอกัน เป้าวางพอดีบนศูนย์หน้า</figcaption>
+          </figure>
+          <figure class="aim-fig">
+            <svg viewBox="0 0 160 160" aria-label="การจัดศูนย์ที่ผิด">
+              <rect x="0" y="0" width="160" height="160" rx="10" class="aim-bg"/>
+              <circle cx="80" cy="110" r="30" class="aim-rear"/>
+              <circle cx="80" cy="110" r="30" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+              <rect x="96" y="86" width="12" height="34" rx="2" class="aim-front-bad"/>
+              <circle cx="102" cy="76" r="16" class="aim-target" opacity=".5"/>
+            </svg>
+            <figcaption>✘ ผิด: ศูนย์หน้าเอียงไปด้านข้าง / ไม่เสมอกัน กระสุนจะไปคนละทางกับที่เล็ง</figcaption>
+          </figure>
+        </div>
+        <div class="aim-notes">
+          <h3>① การจัดศูนย์ (Sight Alignment)</h3>
+          <p>จัดให้ <strong>ยอดศูนย์หน้าอยู่กึ่งกลางช่องศูนย์หลังพอดี</strong> และปลายทั้งสองอยู่ระดับเดียวกัน มีช่องว่างเท่ากันทั้งซ้าย–ขวา</p>
+          <h3>② ภาพเล็ง (Sight Picture)</h3>
+          <p>นำศูนย์ที่จัดแล้วไปวางที่ <strong>จุดเล็งบนเป้า</strong> (ตามที่ครูฝึกกำหนด เช่น กึ่งกลางเป้า หรือขอบล่างวงดำ)</p>
+          <div class="gold-rule">
+            <span class="gold-tag">กฎทองของการเล็ง</span>
+            <p><strong>“เพ่งที่ศูนย์หน้าให้คมชัด”</strong> ตาคนเราโฟกัสได้ทีละระยะ ให้ศูนย์หน้าคมชัดที่สุด ส่วนเป้าและศูนย์หลังจะพร่ามัวเล็กน้อยเป็นเรื่องปกติ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== การหายใจ ==================== -->
+    <section id="breath" class="sect">
+      <div class="sect-head"><span class="num">07</span><h2>การควบคุมการหายใจ</h2></div>
+      <p>ขณะหายใจ หน้าอกและปืนจะขยับขึ้น–ลงเล็กน้อยตามจังหวะ ทำให้ศูนย์เลื่อนออกจากเป้า จึงต้องยิงในช่วงที่ปืนนิ่งที่สุด นั่นคือ <strong>ช่วงหยุดหายใจตามธรรมชาติ</strong></p>
+      <ol class="steps">
+        <li>หายใจเข้าปกติ</li>
+        <li><strong>ผ่อนลมหายใจออกประมาณ 70%</strong> แล้วหยุดค้างไว้อย่างเป็นธรรมชาติ (ไม่กลั้นจนเกร็ง)</li>
+        <li>ในช่วงหยุดนี้ (ประมาณ 3–5 วินาที) ปืนจะนิ่งที่สุด — เล็งให้ละเอียดและลั่นไก</li>
+        <li>หากยังยิงไม่ทันภายในเวลานั้น ให้กลับมาหายใจใหม่ อย่าฝืนกลั้นจนตาลาย</li>
+      </ol>
+      <div class="callout callout-warn"><strong>อย่ากลั้นหายใจนานเกินไป</strong> เพราะทำให้กล้ามเนื้อสั่น หัวใจเต้นแรง และภาพเล็งพร่า หากพลาดช่วงนิ้ง ให้เริ่มจังหวะหายใจใหม่</div>
+    </section>
+
+    <!-- ==================== การลั่นไก ==================== -->
+    <section id="trigger" class="sect">
+      <div class="sect-head"><span class="num">08</span><h2>การลั่นไก</h2></div>
+      <p>การลั่นไกคือขั้นตอนที่ผู้เริ่มต้นทำพลาดมากที่สุด เพราะ “กระตุก” หรือ “กระชากไก” ทำให้ปืนสะบัดออกจากเป้าในเสี้ยววินาทีก่อนกระสุนออก</p>
+      <div class="do-dont">
+        <div class="dd dd-do">
+          <h4>✔ ควรทำ</h4>
+          <ul>
+            <li>วางกลางนิ้วชี้ (ส่วนท้องนิ้วแรก) บนหน้าไก</li>
+            <li>ค่อย ๆ เพิ่มแรง <strong>บีบไกตรงไปด้านหลังอย่างนุ่มนวลและต่อเนื่อง</strong></li>
+            <li>ให้กระสุนลั่น “แบบไม่ทันรู้ตัว” (Surprise break) ขณะเพ่งศูนย์หน้าอยู่</li>
+            <li><strong>ค้างไกไว้</strong>หลังยิง (Follow‑through) แล้วค่อยผ่อน</li>
+          </ul>
+        </div>
+        <div class="dd dd-dont">
+          <h4>✘ อย่าทำ</h4>
+          <ul>
+            <li>อย่ากระตุก/กระชากไกทันที</li>
+            <li>อย่าเกร็งไหล่หรือหลับตาเกร็งหน้ารอเสียง (Flinch)</li>
+            <li>อย่าใช้ปลายนิ้วหรือข้อนิ้วเกี่ยวไกเฉียง ๆ</li>
+            <li>อย่าเผลอเอานิ้วเข้าโกร่งไกก่อนพร้อมยิง</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout callout-tip"><strong>ฝึกโดยไม่ใช้กระสุน (Dry fire):</strong> วางปลอกกระสุนเปล่าหรือเหรียญไว้บนลำกล้อง แล้วลั่นไก หากทำถูกต้อง เหรียญจะไม่ตก แสดงว่าลั่นไกได้นิ่งจริง (ทำภายใต้การควบคุมของครูฝึกและเมื่อแน่ใจว่าปืนปลอดภัยแล้วเท่านั้น)</div>
+    </section>
+
+    <!-- ==================== ลำดับการยิง ==================== -->
+    <section id="sequence" class="sect">
+      <div class="sect-head"><span class="num">09</span><h2>ลำดับขั้นการยิง: จำง่าย ๆ ว่า B‑R‑A‑S‑S</h2></div>
+      <p>เมื่อรวมทุกอย่างเข้าด้วยกัน ให้ทำตามลำดับนี้ทุกนัด จนกลายเป็นความเคยชิน</p>
+      <div class="brass">
+        <div class="brass-step"><span>B</span><div><strong>Breathe — หายใจ</strong><p>ตั้งจังหวะหายใจ ผ่อนลมออกสู่ช่วงหยุดตามธรรมชาติ</p></div></div>
+        <div class="brass-step"><span>R</span><div><strong>Relax — ผ่อนคลาย</strong><p>ผ่อนกล้ามเนื้อ ปล่อยให้ร่างกายและฐานรับน้ำหนักปืนเอง</p></div></div>
+        <div class="brass-step"><span>A</span><div><strong>Aim — เล็ง</strong><p>จัดศูนย์ให้พอดี เพ่งที่ศูนย์หน้าให้คมชัด วางบนจุดเล็ง</p></div></div>
+        <div class="brass-step"><span>S</span><div><strong>Slack — เก็บระยะไกว่าง</strong><p>บีบไกเก็บช่วงหลวมของไกออกไปเบา ๆ ก่อน</p></div></div>
+        <div class="brass-step"><span>S</span><div><strong>Squeeze — บีบไก</strong><p>เพิ่มแรงบีบต่อเนื่องจนลั่น แล้วค้างไก (Follow‑through)</p></div></div>
+      </div>
+    </section>
+
+    <!-- ==================== บรรจุ/เลิกบรรจุ ==================== -->
+    <section id="load" class="sect">
+      <div class="sect-head"><span class="num">10</span><h2>การบรรจุ · เลิกบรรจุ · ทำให้ปืนปลอดภัย</h2></div>
+      <p class="warn-inline">⚠ ทุกขั้นตอนต่อไปนี้ ทำได้เฉพาะ<strong>เมื่อได้รับคำสั่งจากครูฝึก</strong> และปากกระบอกชี้ไปในทิศปลอดภัยเสมอ</p>
+
+      <div class="two-col">
+        <div class="proc-card">
+          <h3>การบรรจุกระสุน (Load)</h3>
+          <ol class="steps">
+            <li>ตั้งห้ามไกที่ตำแหน่ง “ห้าม (SAFE)”</li>
+            <li>ใส่ซองกระสุนเข้าที่ให้แน่น (ได้ยินเสียง/รู้สึกล็อก)</li>
+            <li>เมื่อได้รับคำสั่ง ดึงคันรั้งลูกเลื่อนไปด้านหลังสุดแล้วปล่อย เพื่อป้อนกระสุนเข้ารังเพลิง</li>
+            <li>คงห้ามไกที่ “ห้าม” จนกว่าจะได้รับคำสั่งให้ยิง</li>
+          </ol>
+        </div>
+        <div class="proc-card">
+          <h3>เลิกบรรจุ / ทำให้ปลอดภัย (Unload &amp; Clear)</h3>
+          <ol class="steps">
+            <li>ตั้งห้ามไกที่ “ห้าม (SAFE)”</li>
+            <li>ถอดซองกระสุนออก</li>
+            <li>ดึงคันรั้งลูกเลื่อนเปิดค้างไว้ เพื่อคัดกระสุนในรังเพลิงออก</li>
+            <li><strong>ตรวจด้วยตาและนิ้ว</strong>ว่ารังเพลิงว่างจริง ไม่มีกระสุนค้าง</li>
+            <li>รายงาน/แสดงให้ครูฝึกตรวจ — ปืนจึงจะถือว่า “ปลอดภัย”</li>
+          </ol>
+        </div>
+      </div>
+      <div class="callout callout-danger"><strong>“ปืนปลอดภัย” ที่แท้จริง</strong> = ไม่มีซองกระสุน + รังเพลิงว่าง + ตรวจยืนยันแล้ว เท่านั้น อย่าเชื่อคำบอกเล่า ต้องตรวจด้วยตนเองทุกครั้งที่รับปืนต่อจากผู้อื่น</div>
+    </section>
+
+    <!-- ==================== คำสั่งสนามยิง ==================== -->
+    <section id="commands" class="sect">
+      <div class="sect-head"><span class="num">11</span><h2>คำสั่งในสนามยิงปืน</h2></div>
+      <p>ในสนามยิง ทุกคนต้องเงียบและฟังคำสั่งจาก “ผู้ควบคุมการยิง” เท่านั้น ปฏิบัติทันทีและพร้อมเพรียงกัน (ถ้อยคำอาจต่างกันตามระเบียบของแต่ละหน่วย)</p>
+      <div class="table-scroll">
+        <table class="tbl">
+          <thead><tr><th>คำสั่ง</th><th>สิ่งที่ต้องปฏิบัติ</th></tr></thead>
+          <tbody>
+            <tr><td>“เข้าประจำที่ยิง”</td><td>เข้าท่ายิงตามที่กำหนด ปากกระบอกชี้ไปที่แนวเป้า</td></tr>
+            <tr><td>“บรรจุกระสุน”</td><td>ใส่ซองกระสุน (ยังไม่ป้อนเข้ารังเพลิงจนกว่าจะสั่ง) ห้ามไกที่ “ห้าม”</td></tr>
+            <tr><td>“พร้อม”</td><td>ป้อนกระสุนเข้ารังเพลิง เตรียมเล็ง</td></tr>
+            <tr><td>“ปลดห้ามไก / ยิงได้”</td><td>ปลดห้ามไกเป็น “ยิง” นิ้วเข้าโกร่งไกเมื่อเล็งเป้าแล้ว</td></tr>
+            <tr><td class="c-fire">“ยิง”</td><td>เริ่มยิงตามหลักการ B‑R‑A‑S‑S</td></tr>
+            <tr><td class="c-stop">“หยุดยิง!”</td><td><strong>หยุดทันที</strong> นิ้วออกจากไก ตั้งห้ามไก “ห้าม” คงปากกระบอกในทิศปลอดภัย รอคำสั่งต่อไป</td></tr>
+            <tr><td>“เลิกบรรจุ / ตรวจปืน”</td><td>ถอดซอง คัดกระสุนออก เปิดลูกเลื่อนค้าง ให้ตรวจว่าปลอดภัย</td></tr>
+            <tr><td>“ปลอดภัย”</td><td>ยืนยันปืนว่าง — วางปืนหรือปฏิบัติตามคำสั่งถัดไป</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-danger"><strong>คำสั่ง “หยุดยิง!” สำคัญที่สุด</strong> — ไม่ว่าใครตะโกน ทุกคนต้องหยุดยิงทันทีโดยไม่มีเงื่อนไข เพราะอาจมีคนหรือสิ่งของเข้าไปในแนวเป้า</div>
+    </section>
+
+    <!-- ==================== เหตุติดขัด ==================== -->
+    <section id="malfunction" class="sect">
+      <div class="sect-head"><span class="num">12</span><h2>การแก้ไขเหตุติดขัดเบื้องต้น (SPORTS)</h2></div>
+      <p>หากลั่นไกแล้วปืนไม่ยิง (ด้าน/ติดขัด) <strong>อย่าตกใจ อย่าหันปืน</strong> ให้คงปากกระบอกไปที่เป้า รอ 3–5 วินาที (เผื่อกระสุนด้าน) แล้วแจ้งครูฝึก จากนั้นจึงแก้ตามขั้นตอน SPORTS</p>
+      <div class="sports">
+        <div class="sp"><b>S</b><span>Slap</span><p>ตบซองกระสุนจากด้านล่างให้เข้าที่แน่น</p></div>
+        <div class="sp"><b>P</b><span>Pull</span><p>ดึงคันรั้งลูกเลื่อนไปด้านหลังสุด</p></div>
+        <div class="sp"><b>O</b><span>Observe</span><p>สังเกตว่ามีปลอก/กระสุนคัดออกหรือไม่</p></div>
+        <div class="sp"><b>R</b><span>Release</span><p>ปล่อยคันรั้งลูกเลื่อนให้ป้อนกระสุนนัดใหม่</p></div>
+        <div class="sp"><b>T</b><span>Tap</span><p>ตบ/ดันฝาปิดครอบลูกเลื่อนให้เข้าที่</p></div>
+        <div class="sp"><b>S</b><span>Shoot</span><p>เล็งและลองลั่นไกอีกครั้ง</p></div>
+      </div>
+      <div class="callout callout-warn"><strong>หากยังไม่ยิงหรือพบสิ่งผิดปกติ</strong> (เช่น เสียงผิดปกติ ควันมาก กระสุนค้าง) ให้หยุด ตั้งห้ามไก คงทิศปากกระบอก และเรียกครูฝึกทันที ห้ามแกะแงะเองเด็ดขาด</div>
+    </section>
+
+    <!-- ==================== ดูแลรักษา ==================== -->
+    <section id="care" class="sect">
+      <div class="sect-head"><span class="num">13</span><h2>การดูแลรักษาอาวุธ</h2></div>
+      <p>อาวุธที่สะอาดและได้รับการดูแล จะทำงานเชื่อถือได้และปลอดภัย การทำความสะอาดทุกครั้งเริ่มจาก “ตรวจให้ปลอดภัยก่อน” เสมอ</p>
+      <ul class="checklist">
+        <li><strong>ตรวจให้ปลอดภัยก่อนเสมอ:</strong> ถอดซอง คัดกระสุนออก ตรวจรังเพลิงว่าง ก่อนถอด/ทำความสะอาด</li>
+        <li><strong>ถอดแยกชิ้นส่วน</strong> (Field strip) ตามที่ครูฝึกสอน เท่าที่กำหนดเท่านั้น</li>
+        <li><strong>ทำความสะอาดลำกล้องและรังเพลิง</strong> ด้วยแปรงและผ้า เช็ดคราบเขม่าดินปืน</li>
+        <li><strong>หยอดน้ำมัน</strong> บาง ๆ ตามจุดที่กำหนด ไม่มากจนเยิ้ม</li>
+        <li><strong>ประกอบกลับ</strong> ให้ครบถ้วน ทดสอบการทำงานของกลไก (โดยไม่มีกระสุน)</li>
+        <li><strong>เก็บรักษา</strong> ในที่แห้ง ตามระเบียบคลังอาวุธ พร้อมลงบัญชี</li>
+      </ul>
+    </section>
+
+    <!-- ==================== ระเบียบสนาม ==================== -->
+    <section id="rules" class="sect">
+      <div class="sect-head"><span class="num">14</span><h2>ระเบียบและมารยาทในสนามยิงปืน</h2></div>
+      <div class="two-col">
+        <div class="proc-card proc-do">
+          <h3>✔ สิ่งที่ต้องทำ</h3>
+          <ul class="tick">
+            <li>ฟังและปฏิบัติตามคำสั่งผู้ควบคุมการยิงเท่านั้น</li>
+            <li>ควบคุมทิศปากกระบอกไปที่แนวเป้าตลอดเวลา</li>
+            <li>สวมอุปกรณ์ป้องกันหูและตาทุกครั้ง</li>
+            <li>ตะโกน “หยุดยิง!” ได้ทันทีหากเห็นเหตุอันตราย</li>
+            <li>วางปืนโดยเปิดลูกเลื่อนค้าง/ตรวจว่าว่างเมื่อไม่ยิง</li>
+          </ul>
+        </div>
+        <div class="proc-card proc-dont">
+          <h3>✘ สิ่งที่ห้ามทำ</h3>
+          <ul class="cross">
+            <li>ห้ามหันปืนออกจากแนวเป้าหรือหันไปทางผู้อื่น</li>
+            <li>ห้ามเอานิ้วเข้าโกร่งไกก่อนได้รับคำสั่งให้ยิง</li>
+            <li>ห้ามหยิบ/แตะปืนขณะมีคนอยู่หน้าแนวยิง</li>
+            <li>ห้ามหยอกล้อ วิ่ง หรือส่งเสียงรบกวนในสนาม</li>
+            <li>ห้ามยิงหากไม่แน่ใจเป้าหมายและแนวหลังเป้า</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== แบบทดสอบ ==================== -->
+    <section id="quiz" class="sect">
+      <div class="sect-head"><span class="num">15</span><h2>แบบทดสอบตนเอง</h2></div>
+      <p>ตอบคำถามเพื่อทบทวนความเข้าใจ ระบบจะเฉลยและอธิบายทันทีเมื่อเลือกคำตอบ (ข้อมูลอยู่ในเครื่อง ไม่ส่งออกที่ใด)</p>
+      <div id="quizBox" class="quiz"></div>
+      <div class="quiz-foot">
+        <button id="quizReset" class="btn btn-ghost">เริ่มทำใหม่</button>
+        <p id="quizScore" class="quiz-score" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p><strong>สื่อการสอนพื้นฐานการยิงปืน</strong> — จัดทำเพื่อการฝึกอบรมทหารกองประจำการที่ยังไม่เคยยิงปืนมาก่อน</p>
+      <p class="foot-note">เนื้อหานี้เป็นแนวทางพื้นฐานเพื่อประกอบการสอน <strong>การฝึกยิงจริงต้องอยู่ภายใต้การควบคุมของครูฝึกและระเบียบของหน่วยเสมอ</strong> ให้ยึดคู่มือและคำสั่งของหน่วยเป็นหลักเมื่อมีข้อแตกต่าง</p>
+    </footer>
+
+  </main>
+</div>
+
+<button id="toTop" class="to-top" aria-label="กลับขึ้นบนสุด" hidden>↑</button>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
